@@ -6,6 +6,7 @@ MediaWiki link syntax: [[Type 2|Page-2#type-2]]
 ### two
 ### three
 ### four
+### five
 
 ***
 
